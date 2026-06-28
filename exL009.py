@@ -1,0 +1,17 @@
+n1 = int(input('Digite um número para ver sua tabuada: '))
+for i in range(1,11): #vai do 1 até 10
+    print(f'{n1} x {i} = {n1*i}')
+
+n = int(input('Digite um número para ver sua tabuada: '))
+print('-'*12)
+print(f'{n} x 1 = {n*1}')
+print(f'{n} x 2 = {n*2}')
+print(f'{n} x 3 = {n*3}')
+print(f'{n} x 4 = {n*4}')
+print(f'{n} x 5 = {n*5}')
+print(f'{n} x 6 = {n*6}')
+print(f'{n} x 7 = {n*7}')
+print(f'{n} x 8 = {n*8}')
+print(f'{n} x 9 = {n*9}')
+print(f'{n} x 10 = {n*10}')
+print('-'*12)
